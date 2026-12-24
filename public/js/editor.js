@@ -31,13 +31,13 @@ require(['vs/editor/editor.main'], function() {
             });
 
             if (!response.ok) {
-                throw new Error(response.text());
+                throw new Error(await response.text());
             }
 
             const html = await response.text();
             preview.srcdoc = html;
         } catch (error) {
-            preview.srcdoc = error.message();
+            console.error(error.message);
         }
 
     });
