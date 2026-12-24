@@ -9,7 +9,8 @@ require(['vs/editor/editor.main'], function() {
         document.getElementById('editor-container'),
         {
             value: '',
-            language: 'markdown'
+            language: 'markdown',
+            automaticLayout: true
         }
     );
 
