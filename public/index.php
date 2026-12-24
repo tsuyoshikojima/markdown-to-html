@@ -4,6 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Markdown to HTML</title>
+        <link rel="stylesheet" href="css/style.css">
     </head>
 
     <body>
@@ -12,7 +13,7 @@
         <div class="container">
             <div class="editor">
                 <h2>Markdown Editor</h2>
-                <div id="editor-container" style="height: 500px;">
+                <div id="editor-container">
 
                 </div>
             </div>
